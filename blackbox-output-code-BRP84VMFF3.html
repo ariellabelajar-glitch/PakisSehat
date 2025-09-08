@@ -1,0 +1,936 @@
+<html class="scroll-smooth" lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Form Kebersihan Lingkungan Rumah - Sanitasi, PHBS &amp; Dapur Sehat
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gradient-to-b from-green-100 to-green-50 min-h-screen flex flex-col">
+  <header class="bg-green-600 text-white p-5 shadow-md flex items-center justify-center">
+   <img alt="Logo daun hijau melambangkan kebersihan dan lingkungan" class="mr-3" height="40" src="https://storage.googleapis.com/a1aa/image/de4d7ced-9170-432b-e5e2-d85f06fb8b87.jpg" width="40"/>
+   <h1 class="text-2xl font-semibold">
+    Form Kebersihan Lingkungan Rumah
+   </h1>
+  </header>
+  <main class="flex-grow container mx-auto px-5 py-8 max-w-4xl w-full">
+   <section class="bg-white rounded-lg shadow-lg p-6">
+    <h2 class="text-xl font-semibold text-green-700 mb-6 text-center">
+     Isi Form Bulanan
+    </h2>
+    <form autocomplete="off" class="space-y-6" id="cleanlinessForm" novalidate="" enctype="multipart/form-data">
+     <div>
+      <label class="block text-green-800 font-medium mb-1" for="name">
+       Nama Ibu Kader
+      </label>
+      <input class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="name" name="name" placeholder="Masukkan nama lengkap" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-green-800 font-medium mb-1" for="month">
+       Bulan
+      </label>
+      <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="month" name="month" required="">
+       <option disabled="" selected="" value="">
+        Pilih bulan
+       </option>
+       <option value="Januari">
+        Januari
+       </option>
+       <option value="Februari">
+        Februari
+       </option>
+       <option value="Maret">
+        Maret
+       </option>
+       <option value="April">
+        April
+       </option>
+       <option value="Mei">
+        Mei
+       </option>
+       <option value="Juni">
+        Juni
+       </option>
+       <option value="Juli">
+        Juli
+       </option>
+       <option value="Agustus">
+        Agustus
+       </option>
+       <option value="September">
+        September
+       </option>
+       <option value="Oktober">
+        Oktober
+       </option>
+       <option value="November">
+        November
+       </option>
+       <option value="Desember">
+        Desember
+       </option>
+      </select>
+     </div>
+     <div>
+      <label class="block text-green-800 font-medium mb-1">
+       Pilih Opsi Pengisian Kebersihan
+      </label>
+      <div class="flex space-x-6">
+       <label class="flex items-center space-x-2 cursor-pointer">
+        <input checked="" class="form-radio text-green-600" name="option" type="radio" value="sanitasi_phbs"/>
+        <span class="text-green-700 font-medium">
+         PHBS &amp; Sanitasi
+        </span>
+       </label>
+       <label class="flex items-center space-x-2 cursor-pointer">
+        <input class="form-radio text-green-600" name="option" type="radio" value="dapur"/>
+        <span class="text-green-700 font-medium">
+         Dapur Sehat
+        </span>
+       </label>
+      </div>
+     </div>
+
+     <!-- PHBS & Sanitasi Section -->
+     <div id="sanitasiSection" class="space-y-6 max-h-[600px] overflow-y-auto border border-green-300 rounded-md p-4 bg-green-50">
+      <h3 class="text-green-700 font-semibold text-lg border-b border-green-300 pb-1 mb-4">
+       Kuisioner PHBS &amp; Sanitasi
+      </h3>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">1. Persalinan ditolong tenaga kesehatan</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah dalam 24 bulan terakhir ada anggota melahirkan? (Jika tidak, lanjut ke modul berikutnya)</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="melahirkan" name="melahirkan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah persalinan terakhir ditolong oleh tenaga kesehatan (bidan/dokter/perawat)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="persalinanTenagaKesehatan" name="persalinanTenagaKesehatan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah persalinan terakhir berlangsung di fasilitas kesehatan (puskesmas/RS/klinik)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="persalinanFaskes" name="persalinanFaskes" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Jika ada kehamilan berikutnya, apakah keluarga berencana persalinan di fasilitas kesehatan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="rencanaPersalinanFaskes" name="rencanaPersalinanFaskes" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">2. Pemberian ASI eksklusif</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah memiliki anak usia 6–23 bulan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="anak6_23bulan" name="anak6_23bulan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Pada usia 0–6 bulan, apakah bayi hanya menerima ASI (tanpa tambahan makanan/minuman lain)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="asiEksklusif" name="asiEksklusif" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah ibu pernah mendapat konseling ASI dari tenaga kesehatan/kader?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="konselingASI" name="konselingASI" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">3. Penimbangan balita setiap bulan</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah memiliki balita (0–59 bulan)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="balita" name="balita" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah dalam 2 bulan terakhir balita ditimbang minimal 1 kali setiap bulan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="penimbanganBalita" name="penimbanganBalita" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah balita memiliki dan membawa KMS/Buku KIA saat penimbangan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="bawaKMS" name="bawaKMS" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah penimbangan rutin dilakukan di posyandu/fasilitas kesehatan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="penimbanganRutin" name="penimbanganRutin" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">4. Menggunakan air bersih</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah sumber air minum utama berasal dari sumber yang aman (PDAM, sumur bor, sumur gali terlindung, mata air terlindung, air isi ulang tersertifikasi)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="sumberAirAman" name="sumberAirAman" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah wadah penyimpanan air minum tertutup rapat?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="wadahTertutup" name="wadahTertutup" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">5. Cuci tangan pakai sabun</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah tersedia tempat cuci tangan dengan sabun dan air mengalir di rumah? (Observasi enumerator)</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="tempatCuciTangan" name="tempatCuciTangan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah keluarga mencuci tangan dengan sabun sebelum makan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="cuciTanganSebelumMakan" name="cuciTanganSebelumMakan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah keluarga mencuci tangan dengan sabun setelah buang air besar?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="cuciTanganSetelahBAB" name="cuciTanganSetelahBAB" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">6. Menggunakan jamban sehat</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah rumah menggunakan jamban sehat dengan leher angsa/plat dan septic tank kedap?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="jambanSehat" name="jambanSehat" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah jamban dibersihkan secara rutin (≥1x/minggu)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="bersihkanJamban" name="bersihkanJamban" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah tidak ada anggota rumah tangga yang BAB di kebun/sungai/laut?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="tidakBABSembarangan" name="tidakBABSembarangan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">7. Memberantas jentik nyamuk</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah keluarga menguras bak penampung air minimal sekali seminggu?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="mengurasBak" name="mengurasBak" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah wadah penampungan air ditutup?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="tutupWadah" name="tutupWadah" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah rumah bebas dari jentik nyamuk (cek visual enumerator)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="bebasJentik" name="bebasJentik" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">8. Konsumsi buah dan sayur</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah dalam 7 hari terakhir keluarga mengonsumsi sayur setiap hari (≥5 dari 7 hari)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="konsumsiSayur" name="konsumsiSayur" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah dalam 7 hari terakhir keluarga mengonsumsi buah setiap hari (≥5 dari 7 hari)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="konsumsiBuah" name="konsumsiBuah" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah keluarga membatasi konsumsi gorengan/minuman berpemanis &lt;5 dari 7 hari?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="batasiGorengan" name="batasiGorengan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">9. Aktivitas fisik</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah sebagian besar orang dewasa melakukan aktivitas fisik ≥150 menit/minggu?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="aktivitasDewasa" name="aktivitasDewasa" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah anak-anak (5–17 tahun) melakukan aktivitas fisik ≥60 menit/hari (≥5 dari 7 hari)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="aktivitasAnak" name="aktivitasAnak" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah keluarga membatasi waktu layar (TV/HP) &lt;2 jam/hari di waktu luang?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="batasiLayar" name="batasiLayar" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">10. Tidak merokok di dalam rumah</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah ada aturan 'bebas asap rokok di dalam rumah'?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="aturanRokok" name="aturanRokok" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Dalam 7 hari terakhir, apakah tidak ada orang merokok di dalam rumah?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="tidakMerokok" name="tidakMerokok" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Jika ada anak/balita, apakah mereka tidak terpapar asap rokok di dalam rumah?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="anakTidakTerpaparRokok" name="anakTidakTerpaparRokok" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <div>
+       <label class="block text-green-800 font-medium mb-1" for="photoSanitasi">
+        Tambah Foto (PHBS &amp; Sanitasi)
+       </label>
+       <input accept="image/*" class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="photoSanitasi" name="photoSanitasi" type="file"/>
+      </div>
+     </div>
+
+     <!-- Dapur Sehat Section -->
+     <div id="dapurSection" class="hidden space-y-6 max-h-[600px] overflow-y-auto border border-green-300 rounded-md p-4 bg-green-50">
+      <h3 class="text-green-700 font-semibold text-lg border-b border-green-300 pb-1 mb-4">
+       Kuisioner Dapur Sehat
+      </h3>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">BAGIAN A: KEBERSIHAN LINGKUNGAN DAPUR</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah terlihat sampah berserakan di lingkungan sekitar dapur?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="sampahBerserakan" name="sampahBerserakan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah tersedia tempat sampah yang tertutup, kuat, dan mudah dibersihkan di area dapur?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="tempatSampahTertutup" name="tempatSampahTertutup" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah tidak terlihat ada lalat, kecoa, atau tikus di sekitar area dapur?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="bebasHama" name="bebasHama" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah tersedia sabun dan air bersih untuk mencuci tangan di dekat area masak/cuci piring?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="sabunAirCuciTangan" name="sabunAirCuciTangan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah peralatan makan dan masak (piring, panci, sendok) dicuci dengan sabun hingga bersih?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="alatMasakBersih" name="alatMasakBersih" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">BAGIAN B: PENANGANAN BAHAN MAKANAN</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah tangan selalu dicuci pakai sabun sebelum mengolah dan menghidangkan makanan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="cuciTanganSebelumOlahan" name="cuciTanganSebelumOlahan" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah bahan makanan mentah (sayuran, daging, ikan) selalu dicuci dengan air bersih mengalir sebelum dimasak?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="cuciBahanMentah" name="cuciBahanMentah" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah pisau dan talenan untuk bahan mentah (misal: daging) dan makanan matang dipisahkan?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="pisauTalenanPisah" name="pisauTalenanPisah" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <fieldset class="mb-4">
+       <legend class="font-semibold text-green-800 mb-2">BAGIAN C: PROSES MEMASAK DAN PENYIMPANAN</legend>
+       <div class="space-y-3">
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah air untuk minum dan memasak sudah direbus hingga mendidih?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="airDirebus" name="airDirebus" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah makanan (terutama daging, telur, ikan) dimasak sampai benar-benar matang?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="makananMatang" name="makananMatang" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah makanan yang sudah matang selalu disimpan dalam wadah tertutup dengan penutup yang bersih (misal: tudung saji atau kotak makanan)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="makananTertutup" name="makananTertutup" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+        <div>
+         <label class="block text-green-700 font-medium mb-1">Apakah makanan kemarin disimpan di tempat yang bersih dan tidak berdekatan dengan bahan berbahaya dan beracun (misal: deterjen, obat nyamuk)?</label>
+         <select class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="makananBersih" name="makananBersih" required="">
+          <option disabled="" selected="" value="">
+           Pilih jawaban
+          </option>
+          <option value="Ya">Ya</option>
+          <option value="Tidak">Tidak</option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+
+      <div>
+       <label class="block text-green-800 font-medium mb-1" for="photoDapur">
+        Tambah Foto (Dapur Sehat)
+       </label>
+       <input accept="image/*" class="w-full border border-green-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-green-400" id="photoDapur" name="photoDapur" type="file"/>
+      </div>
+     </div>
+
+     <div>
+      <label class="block text-green-800 font-medium mb-1" for="notes">
+       Catatan (opsional)
+      </label>
+      <textarea class="w-full border border-green-300 rounded-md px-3 py-2 resize-none focus:outline-none focus:ring-2 focus:ring-green-400" id="notes" name="notes" placeholder="Tulis catatan tambahan jika ada" rows="3"></textarea>
+     </div>
+     <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 rounded-md transition-colors" type="submit">
+      Kirim
+     </button>
+    </form>
+   </section>
+   <section class="mt-10">
+    <h3 class="text-center text-green-700 font-semibold mb-4 text-lg">
+     Data Pengisian Bulanan
+    </h3>
+    <div class="bg-white rounded-lg shadow-lg p-4 max-h-96 overflow-y-auto space-y-4" id="entriesList">
+     <p class="text-center text-green-600">
+      Belum ada data pengisian.
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer class="bg-green-600 text-white text-center py-4 mt-auto">
+   <p class="text-sm">
+    © 2024 Kader Kebersihan Lingkungan
+   </p>
+  </footer>
+  <script>
+   const form = document.getElementById('cleanlinessForm');
+    const entriesList = document.getElementById('entriesList');
+    const sanitasiSection = document.getElementById('sanitasiSection');
+    const dapurSection = document.getElementById('dapurSection');
+    const optionRadios = form.option;
+
+    function toggleSections() {
+      const selected = [...optionRadios].find(r => r.checked).value;
+      if (selected === 'sanitasi_phbs') {
+        sanitasiSection.classList.remove('hidden');
+        dapurSection.classList.add('hidden');
+        // Set required attributes for sanitasi_phbs inputs
+        Array.from(sanitasiSection.querySelectorAll('select')).forEach(s => s.required = true);
+        // Remove required for dapur inputs
+        Array.from(dapurSection.querySelectorAll('select')).forEach(s => s.required = false);
+        // Remove required for photoDapur
+        form.photoDapur.required = false;
+        form.photoSanitasi.required = false;
+      } else {
+        sanitasiSection.classList.add('hidden');
+        dapurSection.classList.remove('hidden');
+        // Set required attributes for dapur inputs
+        Array.from(dapurSection.querySelectorAll('select')).forEach(s => s.required = true);
+        // Remove required for sanitasi_phbs inputs
+        Array.from(sanitasiSection.querySelectorAll('select')).forEach(s => s.required = false);
+        // Remove required for photoSanitasi
+        form.photoSanitasi.required = false;
+        form.photoDapur.required = false;
+      }
+    }
+
+    [...optionRadios].forEach(radio => {
+      radio.addEventListener('change', toggleSections);
+    });
+
+    function createEntryCard(entry) {
+      const card = document.createElement('div');
+      card.className =
+        'border border-green-300 rounded-md p-4 bg-green-50 shadow-sm max-w-full break-words';
+
+      const nameEl = document.createElement('p');
+      nameEl.className = 'font-semibold text-green-800';
+      nameEl.textContent = `Nama: ${entry.name}`;
+
+      const monthEl = document.createElement('p');
+      monthEl.className = 'text-green-700';
+      monthEl.textContent = `Bulan: ${entry.month}`;
+
+      const optionEl = document.createElement('p');
+      optionEl.className = 'text-green-700 font-semibold mt-1';
+      optionEl.textContent = `Opsi: ${entry.option === 'sanitasi_phbs' ? 'PHBS & Sanitasi' : 'Dapur Sehat'}`;
+
+      card.appendChild(nameEl);
+      card.appendChild(monthEl);
+      card.appendChild(optionEl);
+
+      if (entry.option === 'sanitasi_phbs') {
+        const fields = [
+          { label: '1. Persalinan - Ada anggota melahirkan?', key: 'melahirkan' },
+          { label: 'Persalinan terakhir ditolong tenaga kesehatan', key: 'persalinanTenagaKesehatan' },
+          { label: 'Persalinan terakhir di fasilitas kesehatan', key: 'persalinanFaskes' },
+          { label: 'Rencana persalinan di fasilitas kesehatan', key: 'rencanaPersalinanFaskes' },
+
+          { label: '2. Pemberian ASI eksklusif - Memiliki anak usia 6–23 bulan?', key: 'anak6_23bulan' },
+          { label: 'Bayi hanya menerima ASI 0–6 bulan', key: 'asiEksklusif' },
+          { label: 'Pernah mendapat konseling ASI', key: 'konselingASI' },
+
+          { label: '3. Penimbangan balita - Memiliki balita (0–59 bulan)?', key: 'balita' },
+          { label: 'Balita ditimbang minimal 1x setiap bulan 2 bulan terakhir', key: 'penimbanganBalita' },
+          { label: 'Balita membawa KMS/Buku KIA saat penimbangan', key: 'bawaKMS' },
+          { label: 'Penimbangan rutin di posyandu/faskes', key: 'penimbanganRutin' },
+
+          { label: '4. Menggunakan air bersih - Sumber air minum utama aman', key: 'sumberAirAman' },
+          { label: 'Wadah penyimpanan air minum tertutup rapat', key: 'wadahTertutup' },
+
+          { label: '5. Cuci tangan pakai sabun - Tempat cuci tangan tersedia', key: 'tempatCuciTangan' },
+          { label: 'Cuci tangan dengan sabun sebelum makan', key: 'cuciTanganSebelumMakan' },
+          { label: 'Cuci tangan dengan sabun setelah BAB', key: 'cuciTanganSetelahBAB' },
+
+          { label: '6. Menggunakan jamban sehat - Rumah menggunakan jamban sehat', key: 'jambanSehat' },
+          { label: 'Jamban dibersihkan rutin', key: 'bersihkanJamban' },
+          { label: 'Tidak ada BAB sembarangan', key: 'tidakBABSembarangan' },
+
+          { label: '7. Memberantas jentik nyamuk - Menguras bak penampung air', key: 'mengurasBak' },
+          { label: 'Wadah penampungan air ditutup', key: 'tutupWadah' },
+          { label: 'Rumah bebas jentik nyamuk', key: 'bebasJentik' },
+
+          { label: '8. Konsumsi buah dan sayur - Mengonsumsi sayur ≥5 hari/minggu', key: 'konsumsiSayur' },
+          { label: 'Mengonsumsi buah ≥5 hari/minggu', key: 'konsumsiBuah' },
+          { label: 'Membatasi gorengan/minuman berpemanis <5 hari/minggu', key: 'batasiGorengan' },
+
+          { label: '9. Aktivitas fisik - Orang dewasa aktif ≥150 menit/minggu', key: 'aktivitasDewasa' },
+          { label: 'Anak-anak aktif ≥60 menit/hari', key: 'aktivitasAnak' },
+          { label: 'Membatasi waktu layar <2 jam/hari', key: 'batasiLayar' },
+
+          { label: '10. Tidak merokok di dalam rumah - Aturan bebas asap rokok', key: 'aturanRokok' },
+          { label: 'Tidak ada orang merokok 7 hari terakhir', key: 'tidakMerokok' },
+          { label: 'Anak/balita tidak terpapar asap rokok', key: 'anakTidakTerpaparRokok' }
+        ];
+        fields.forEach(f => {
+          if (entry[f.key]) {
+            const p = document.createElement('p');
+            p.className = 'text-green-700';
+            p.textContent = `${f.label}: ${entry[f.key]}`;
+            card.appendChild(p);
+          }
+        });
+        if (entry.photoSanitasi) {
+          const img = document.createElement('img');
+          img.className = 'mt-3 rounded-md border border-green-300 max-w-full h-auto';
+          img.alt = `Foto PHBS & Sanitasi yang diunggah oleh ${entry.name} pada bulan ${entry.month}`;
+          img.src = entry.photoSanitasi;
+          card.appendChild(img);
+        }
+      } else if (entry.option === 'dapur') {
+        const fields = [
+          { label: 'BAGIAN A: Sampah berserakan di sekitar dapur?', key: 'sampahBerserakan' },
+          { label: 'Tempat sampah tertutup, kuat, mudah dibersihkan?', key: 'tempatSampahTertutup' },
+          { label: 'Tidak terlihat lalat, kecoa, tikus di dapur?', key: 'bebasHama' },
+          { label: 'Tersedia sabun dan air bersih di dekat area masak?', key: 'sabunAirCuciTangan' },
+          { label: 'Peralatan makan dan masak dicuci dengan sabun?', key: 'alatMasakBersih' },
+
+          { label: 'BAGIAN B: Tangan dicuci pakai sabun sebelum olah makanan?', key: 'cuciTanganSebelumOlahan' },
+          { label: 'Bahan makanan mentah dicuci dengan air bersih mengalir?', key: 'cuciBahanMentah' },
+          { label: 'Pisau dan talenan bahan mentah dan matang dipisah?', key: 'pisauTalenanPisah' },
+
+          { label: 'BAGIAN C: Air minum dan memasak direbus hingga mendidih?', key: 'airDirebus' },
+          { label: 'Makanan dimasak sampai benar-benar matang?', key: 'makananMatang' },
+          { label: 'Makanan matang disimpan dalam wadah tertutup bersih?', key: 'makananTertutup' },
+          { label: 'Makanan kemarin disimpan di tempat bersih dan aman?', key: 'makananBersih' }
+        ];
+        fields.forEach(f => {
+          if (entry[f.key]) {
+            const p = document.createElement('p');
+            p.className = 'text-green-700';
+            p.textContent = `${f.label}: ${entry[f.key]}`;
+            card.appendChild(p);
+          }
+        });
+        if (entry.photoDapur) {
+          const img = document.createElement('img');
+          img.className = 'mt-3 rounded-md border border-green-300 max-w-full h-auto';
+          img.alt = `Foto Dapur Sehat yang diunggah oleh ${entry.name} pada bulan ${entry.month}`;
+          img.src = entry.photoDapur;
+          card.appendChild(img);
+        }
+      }
+
+      if (entry.notes) {
+        const notesEl = document.createElement('p');
+        notesEl.className = 'text-green-600 italic mt-2 whitespace-pre-wrap';
+        notesEl.textContent = `Catatan: ${entry.notes}`;
+        card.appendChild(notesEl);
+      }
+
+      return card;
+    }
+
+    function loadEntries() {
+      const data = JSON.parse(localStorage.getItem('cleanlinessEntries')) || [];
+      entriesList.innerHTML = '';
+      if (data.length === 0) {
+        const p = document.createElement('p');
+        p.className = 'text-center text-green-600';
+        p.textContent = 'Belum ada data pengisian.';
+        entriesList.appendChild(p);
+        return;
+      }
+      data.forEach((entry) => {
+        const card = createEntryCard(entry);
+        entriesList.appendChild(card);
+      });
+    }
+
+    // Convert uploaded image file to base64 string for storage and display
+    function getBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.readAsDataURL(file);
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = error => reject(error);
+      });
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const month = form.month.value;
+      const option = [...optionRadios].find(r => r.checked).value;
+      const notes = form.notes.value.trim();
+
+      if (!name || !month || !option) {
+        alert('Mohon isi semua kolom yang wajib.');
+        return;
+      }
+
+      let newEntry = { name, month, option, notes };
+
+      if (option === 'sanitasi_phbs') {
+        const keys = [
+          'melahirkan', 'persalinanTenagaKesehatan', 'persalinanFaskes', 'rencanaPersalinanFaskes',
+          'anak6_23bulan', 'asiEksklusif', 'konselingASI',
+          'balita', 'penimbanganBalita', 'bawaKMS', 'penimbanganRutin',
+          'sumberAirAman', 'wadahTertutup',
+          'tempatCuciTangan', 'cuciTanganSebelumMakan', 'cuciTanganSetelahBAB',
+          'jambanSehat', 'bersihkanJamban', 'tidakBABSembarangan',
+          'mengurasBak', 'tutupWadah', 'bebasJentik',
+          'konsumsiSayur', 'konsumsiBuah', 'batasiGorengan',
+          'aktivitasDewasa', 'aktivitasAnak', 'batasiLayar',
+          'aturanRokok', 'tidakMerokok', 'anakTidakTerpaparRokok'
+        ];
+        for (const key of keys) {
+          const val = form[key].value;
+          if (!val) {
+            alert('Mohon isi semua kuisioner PHBS & Sanitasi.');
+            return;
+          }
+          newEntry[key] = val;
+        }
+        const photoFile = form.photoSanitasi.files[0];
+        if (photoFile) {
+          try {
+            newEntry.photoSanitasi = await getBase64(photoFile);
+          } catch {
+            alert('Gagal memproses foto PHBS & Sanitasi.');
+            return;
+          }
+        }
+      } else if (option === 'dapur') {
+        const keys = [
+          'sampahBerserakan', 'tempatSampahTertutup', 'bebasHama', 'sabunAirCuciTangan', 'alatMasakBersih',
+          'cuciTanganSebelumOlahan', 'cuciBahanMentah', 'pisauTalenanPisah',
+          'airDirebus', 'makananMatang', 'makananTertutup', 'makananBersih'
+        ];
+        for (const key of keys) {
+          const val = form[key].value;
+          if (!val) {
+            alert('Mohon isi semua kuisioner Dapur Sehat.');
+            return;
+          }
+          newEntry[key] = val;
+        }
+        const photoFile = form.photoDapur.files[0];
+        if (photoFile) {
+          try {
+            newEntry.photoDapur = await getBase64(photoFile);
+          } catch {
+            alert('Gagal memproses foto Dapur Sehat.');
+            return;
+          }
+        }
+      }
+
+      const data = JSON.parse(localStorage.getItem('cleanlinessEntries')) || [];
+      data.unshift(newEntry);
+      localStorage.setItem('cleanlinessEntries', JSON.stringify(data));
+
+      form.reset();
+      toggleSections();
+      loadEntries();
+      alert('Data berhasil disimpan. Terima kasih!');
+    });
+
+    window.addEventListener('load', () => {
+      toggleSections();
+      loadEntries();
+    });
+  </script>
+ </body>
+</html>
